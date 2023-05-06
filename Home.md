@@ -1,3 +1,3 @@
 ### Welcome to Group-F8
-## Mentor: 
+## Mentor: Santosh Nandulkar
 ## Semi-automatic wall painting machine
