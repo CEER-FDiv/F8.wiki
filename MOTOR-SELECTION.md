@@ -50,5 +50,5 @@
 ####
       Torque = Force * perpendicular distance * Factor of safety
          = 0.501 * 0.75 * 2
-         = 0.0748 kg-cm
+         = 0.7515 kg-cm
    Therefore we decided to choose 1.6 kg-cm torque stepper motor.
