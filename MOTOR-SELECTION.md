@@ -38,4 +38,17 @@
            bearings + Mass of roller + Mass of Belt + Mass of extra materials
           =657.72 + 657.72 + 100 + 10 + 200 +  31.6
           =1657.04 g
-          = 1.67 kg
+         Total load on two Motors = 1.67 kg
+         Total load on one Motor =0.835 kg
+
+## 7.Force calculation:
+####   Coefficient of friction between Aluminum and Rubber = 0.6
+  FORCE =  u * Total load on one motor
+      F =  0.6 * 0.835
+        = 0.501 kg
+
+####
+      Torque = Force * perpendicular distance * Factor of safety
+         = 0.501 * 0.75 * 2
+         = 0.0748 kg-cm
+   Therefore we decided to choose 1.6 kg-cm torque stepper motor.
