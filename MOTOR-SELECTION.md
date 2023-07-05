@@ -1,20 +1,4 @@
-## 1. Mass of x-axis rod
-        
-             volume of x-axis supporter = length * breadth * height
-                           =60.9 cm * 2 cm * 2 cm
-             Actual volume of the x-axis = 243.6 cm^3
-              Density of Aluminum = 2.7 g/cm^3
 
-             Mass of x-axis supporter=volume of x-axis supporter * density
-                        =243.6 * 2.7
-                        =657.72 g
-
-## 2.Mass of Y-axis rod
-####
-                 volume of y-axis supporter = length * breadth * height
-                           =60.9 cm * 2 cm * 2 cm
-                Actual volume of the y-axis = 243.6 cm^3
-                Density of Aluminum = 2.7 g/cm^3
 
 ## ADAPTER CALCULATION
 
