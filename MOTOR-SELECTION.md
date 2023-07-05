@@ -1,21 +1,22 @@
 ## 1. Mass of x-axis rod
-volume of x-axis supporter = length * breadth * height
+        
+             volume of x-axis supporter = length * breadth * height
                            =60.9 cm * 2 cm * 2 cm
-Actual volume of the x-axis = 243.6 cm^3
-Density of Aluminum = 2.7 g/cm^3
+             Actual volume of the x-axis = 243.6 cm^3
+              Density of Aluminum = 2.7 g/cm^3
 
-Mass of x-axis supporter=volume of x-axis supporter * density
+             Mass of x-axis supporter=volume of x-axis supporter * density
                         =243.6 * 2.7
                         =657.72 g
 
 ## 2.Mass of Y-axis rod
-
-volume of y-axis supporter = length * breadth * height
+####
+                 volume of y-axis supporter = length * breadth * height
                            =60.9 cm * 2 cm * 2 cm
-Actual volume of the y-axis = 243.6 cm^3
-Density of Aluminum = 2.7 g/cm^3
+                Actual volume of the y-axis = 243.6 cm^3
+                Density of Aluminum = 2.7 g/cm^3
 
-Mass of y-axis supporter=volume of y-axis supporter * density
+               Mass of y-axis supporter=volume of y-axis supporter * density
                         =243.6 * 2.7
                         =657.72 g
 
@@ -29,10 +30,12 @@ Mass of y-axis supporter=volume of y-axis supporter * density
 ## 5. Mass of Extra materials (nuts, bolts, wires, roller) = 200 g
 
 ## 6. Mass of Gantry plate = 15.8 g
+####
         Mass of two gantry plate = 15.8 * 2
                                   = 31.68 g
-
-Total load = Mass of x - axis supporter + Mass of  y-axis supporter + Mass of linear bearings + Mass of roller + Mass of Belt + Mass of extra materials
+####
+       Total load = Mass of x - axis supporter + Mass of  y-axis supporter + Mass of linear 
+           bearings + Mass of roller + Mass of Belt + Mass of extra materials
           =657.72 + 657.72 + 100 + 10 + 200 +  31.6
           =1657.04 g
           = 1.67 kg
