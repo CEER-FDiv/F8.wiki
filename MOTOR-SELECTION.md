@@ -16,6 +16,22 @@
                 Actual volume of the y-axis = 243.6 cm^3
                 Density of Aluminum = 2.7 g/cm^3
 
+## ADAPTER CALCULATION
+
+
+<!--StartFragment-->
+
+Sl.No. | Component | Quantity | Voltage (V) | Current (mA) | Current Calculation
+|-- | -- | -- | -- | -- | --|
+1 | Arduino | 1 | 5 | 250 | (1x250x1.5)= 375 mA|
+2 | Stepper Motor | 2 | 12 | 240x2=480 | (480x1x1.5) = 720 mA|
+  Total Current | 2070 mA|
+
+
+<!--EndFragment-->
+</body>
+</html>
+
                Mass of y-axis supporter=volume of y-axis supporter * density
                         =243.6 * 2.7
                         =657.72 g
