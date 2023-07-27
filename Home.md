@@ -1,4 +1,4 @@
 
 # Semi-automatic wall painting machine
-# Mentor:- Santosh Nandukar
+# Mentor:- Santosh Nandurkar
 # Project name:- Paint Wizard
